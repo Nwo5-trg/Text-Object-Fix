@@ -1,4 +1,5 @@
-# text object bypass
-claudetop limited text obj length to 400 bytes (characters) and fucked up newlines in 2.2091, so this mod fixes that :3
+# Text Object Bypass
 
-this mod also includes text length bypass and inserting newlines into text objs with "\\n"
+RobTop limited text object length to 400 bytes (characters) and broke newlines in 2.2091, so this mod fixes both. :3
+
+It also includes a text length bypass and lets you insert newlines into text objects using `\n`.
