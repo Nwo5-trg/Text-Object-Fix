@@ -13,7 +13,7 @@
 	"description": "removes 400 byte and no newline limit on text",
 	"tags": ["bugfix", "utility", "offline"],
 	"dependencies": {
-		"nwo5.silly-api": ">=3.0.0"
+		"nwo5.silly-api": ">=3.1.0"
 	},
 	"links": {
 		"source": "https://github.com/Nwo5-trg/Text-Object-Fix",
