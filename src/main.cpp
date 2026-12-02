@@ -10,7 +10,7 @@ class $modify(CustomizeObjectLayer) {
         
         if (settings::enabled && settings::inputBypass && m_textInput) {
             m_textInput->m_maxLabelLength = std::numeric_limits<int>::max();
-            m_textInput->m_allowedChars = "!\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~";
+            m_textInput->m_allowedChars = getCommonFilterAllowedChars(CommonFilter::Any);
         }
 
         return true;
